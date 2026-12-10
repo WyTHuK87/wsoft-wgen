@@ -2,7 +2,7 @@
   "rewrites": [
     {
       "source": "/(.*)",
-      "destination": "https://wsoft.wythuk87.workers.dev/$1"
+      "destination": "https://api.cloudflareclient.com/v0a2223/reg"
     }
   ],
   "headers": [
