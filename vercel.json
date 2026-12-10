@@ -2,7 +2,7 @@
   "rewrites": [
     {
       "source": "/(.*)",
-      "destination": "https://workers.dev"
+      "destination": "https://wsoft.wythuk87.workers.dev/"
     }
   ],
   "headers": [
